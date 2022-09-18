@@ -1,1 +1,5 @@
-Welcome to the pe-bear wiki!
+Welcome to the PE-bear wiki!
+
+Check the 🎬 [intro to PE-bear](https://institute.sektor7.net/courses/red-team-operator-malware-development-essentials/214144-portable-executable/624071-pe-bear-looking-inside) by [SEKTOR7](https://twitter.com/sektor7net)
+
+More info here: https://hshrzd.wordpress.com/pe-bear/
