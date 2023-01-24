@@ -1,22 +1,27 @@
 PE-bear allows for manual adding of new imports into the import table. To do so, you can follow this small tutorial.
 
-**Step 1** : Make a space by adding new section:
+#### Step 1
+Make a space by adding new section:
 
 ![](img/add_import/step1.png)
 
-**Step 2** : Copy the RVA of new section:
+#### Step 2
+Copy the RVA of new section:
 
 ![](img/add_import/step2.png)
 
-**Step 3** : Move the table into new section:
+#### Step 3
+Move the table into new section:
 
 ![](img/add_import/step3.png)
 
-**Step 4** : Click 'Add new library' to add a new record:
+#### Step 4
+Click 'Add new library' to add a new record:
 
 ![](img/add_import/step4.png)
 
-**Step 5** : Fill the new record by valid RVAs[*] pointing on empty space. At least NameRVA and FirstThunk must be filled:
+#### Step 5
+Fill the new record by valid RVAs[*] pointing on empty space. At least NameRVA and FirstThunk must be filled:
 
 ![](img/add_import/step5.png)
 
@@ -24,11 +29,13 @@ PE-bear allows for manual adding of new imports into the import table. To do so,
 
 ![](img/add_import/step5-a.png)
 
-**Step 6** : Type a library name
+#### Step 6
+Type a library name
 
 ![](img/add_import/step6.png)
 
-**Step 7** : When you filled FirstThunk you can add new function. Select the library and click 'Add a function to the library'. 
+#### Step 7
+When you filled FirstThunk you can add new function. Select the library and click 'Add a function to the library'. 
 
 ![](img/add_import/step7-a.png)
 
@@ -36,7 +43,8 @@ A new record will appear - start by filling the thunk.
 
 ![](img/add_import/step7-b.png)
 
-**Step 8** : If you want to import by name, you must fill the thunk by valid RVA. 
+#### Step 8
+If you want to import by name, you must fill the thunk by valid RVA. 
 
 ![](img/add_import/step8-a.png)
 
