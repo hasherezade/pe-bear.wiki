@@ -20,9 +20,10 @@ PE-bear allows for manual adding of new imports into the import table. To do so,
 
 ![](img/add_import/step5.png)
 
-*-before edit, make sure that "Follow on click" is disabled:
+*-before edit, make sure that "Follow on click" is disabled - otherwise PE-bear will attempt to follow the invalid address, and you will be blocked from editing the field:
 
 ![](img/add_import/step5-a.png)
+
 **Step 6** : Type a library name
 
 ![](img/add_import/step6.png)
