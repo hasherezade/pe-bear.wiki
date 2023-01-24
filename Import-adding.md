@@ -16,10 +16,13 @@ PE-bear allows for manual adding of new imports into the import table. To do so,
 
 ![](img/add_import/step4.png)
 
-**Step 5** : Fill the new record by valid RVAs pointing on empty space. At least NameRVA and FirstThunk must be filled:
+**Step 5** : Fill the new record by valid RVAs[*] pointing on empty space. At least NameRVA and FirstThunk must be filled:
 
 ![](img/add_import/step5.png)
 
+*-before edit, make sure that "Follow on click" is disabled:
+
+![](img/add_import/step5-a.png)
 **Step 6** : Type a library name
 
 ![](img/add_import/step6.png)
