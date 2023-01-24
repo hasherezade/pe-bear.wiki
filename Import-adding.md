@@ -20,7 +20,7 @@ Click 'Add new library' to add a new record:
 
 #### Step 5 - Fill the RVAs in the new record 
 
-Fill the new record by valid RVAs[*] pointing on empty space. At least NameRVA and FirstThunk must be filled:
+Fill the new record by valid RVAs[*] pointing to an empty space within the PE, sufficient to fit the appropriate element in. At least NameRVA and FirstThunk must be filled:
 
 ![](img/add_import/step5.png)
 
