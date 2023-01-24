@@ -4,6 +4,8 @@ PE-bear allows for manual adding of new imports into the import table. To do so,
 
 _In order to accomodate a new record, the Import Table needs to have sufficient free space at the end. Usually this is not the case. That's why the first step will be to move the table into a new location. Firstly, we will create a section where we want to move our table._
 
+Right click on the PE tree view, and select from a menu option of adding a new section.
+
 ![](img/add_import/step1.png)
 
 #### Step 2 - Copy the RVA of the new section
