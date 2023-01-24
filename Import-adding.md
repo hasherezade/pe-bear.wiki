@@ -22,7 +22,9 @@ Click 'Add new library' to add a new record:
 
 ![](img/add_import/step4.png)
 
-#### Step 5 - Fill the RVAs in the new record 
+#### Step 5 - Fill the RVAs in the new record
+
+Before we will be able to fill the information in, we need to manually define where in the PE we want to store it, by pointing to appropriate RVAs.
 
 Fill the new record by valid RVAs[*] pointing to an empty space within the PE, sufficient to fit the appropriate element in. At least NameRVA and FirstThunk must be filled:
 
