@@ -42,7 +42,7 @@ A new record will appear - start by filling the thunk.
 
 ![](img/add_import/step7-b.png)
 
-#### Step 8 - Fill the new imports
+#### Step 8 - Fill the new import's name
 
 If you want to import by name, you must fill the thunk by valid RVA. 
 
