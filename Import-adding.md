@@ -2,6 +2,8 @@ PE-bear allows for manual adding of new imports into the import table. To do so,
 
 #### Step 1 - Make a space by adding a new section
 
+In order to accomodate a new record, the Import Table needs to have sufficient free space at the end. Usually this is not the case. That's why the first step will be to move the table into the new location. Firstly, we will create a section where we want to move our table.
+
 ![](img/add_import/step1.png)
 
 #### Step 2 - Copy the RVA of the new section
@@ -13,6 +15,8 @@ PE-bear allows for manual adding of new imports into the import table. To do so,
 ![](img/add_import/step3.png)
 
 #### Step 4 - Add a new library record
+
+Now, since the table can accommodate a new record, we are free to add it.
 
 Click 'Add new library' to add a new record:
 
