@@ -2,7 +2,7 @@ PE-bear allows for manual adding of new imports into the import table. To do so,
 
 #### Step 1 - Make a space by adding a new section
 
-In order to accomodate a new record, the Import Table needs to have sufficient free space at the end. Usually this is not the case. That's why the first step will be to move the table into a new location. Firstly, we will create a section where we want to move our table.
+_In order to accomodate a new record, the Import Table needs to have sufficient free space at the end. Usually this is not the case. That's why the first step will be to move the table into a new location. Firstly, we will create a section where we want to move our table._
 
 ![](img/add_import/step1.png)
 
@@ -16,7 +16,7 @@ In order to accomodate a new record, the Import Table needs to have sufficient f
 
 #### Step 4 - Add a new library record
 
-Now, since the table can accommodate a new record, we are free to add it.
+_Now, since the table can accommodate a new record, we are free to add it._
 
 Click 'Add new library' to add a new record:
 
@@ -24,7 +24,7 @@ Click 'Add new library' to add a new record:
 
 #### Step 5 - Fill the RVAs in the new record
 
-Before we will be able to fill the information in, we need to manually define where in the PE we want to store it, by pointing to appropriate RVAs.
+_Before we will be able to fill the information in, we need to manually define where in the PE we want to store it, by pointing to appropriate RVAs._
 
 Fill the new record by valid RVAs[*] pointing to an empty space within the PE, sufficient to fit the appropriate element in. At least NameRVA and FirstThunk must be filled:
 
