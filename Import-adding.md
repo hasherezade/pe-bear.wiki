@@ -32,7 +32,7 @@ Fill the new record by valid RVAs[*] pointing to an empty space within the PE, s
 
 ![](img/add_import/step6.png)
 
-#### Step 7 - Add a function to a new library
+#### Step 7 - Add a function to the new library
 
 When you filled FirstThunk you can add new function. Select the library and click 'Add a function to the library'. 
 
