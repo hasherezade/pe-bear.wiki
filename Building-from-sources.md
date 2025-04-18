@@ -28,13 +28,14 @@ If everything went fine, the build will end with:
 [100%] Built target PE-bear
 Install the project...
 -- Install configuration: ""
--- Installing: /home/tester/code/pe-bear/build_qt6/bin/PE-bear
--- Installing: /home/tester/code/pe-bear/build_qt6/share/pixmaps/net.hasherezade.pe-bear.png
--- Installing: /home/tester/code/pe-bear/build_qt6/share/applications/net.hasherezade.pe-bear.desktop
--- Installing: /home/tester/code/pe-bear/build_qt6/share/metainfo/net.hasherezade.pe-bear.metainfo.xml
+-- Installing: [code parent dir path]/pe-bear/build_qt6/bin/PE-bear
+-- Installing: [code parent dir path]/pe-bear/build_qt6/share/pixmaps/net.hasherezade.pe-bear.png
+-- Installing: [code parent dir path]/pe-bear/build_qt6/share/applications/net.hasherezade.pe-bear.desktop
+-- Installing: [code parent dir path]/pe-bear/build_qt6/share/metainfo/net.hasherezade.pe-bear.metainfo.xml
 [  7%] Built target capstone
 [ 19%] Built target bearparser
 [ 21%] Built target libdisasm
 [ 22%] Built target sig_finder
 [100%] Built target PE-bear
 ```
+The PE-bear binary is in the `bin` directory.
