@@ -1,3 +1,8 @@
+In PE-bear, you can add a new import to the import table automatically or manually. The automated way is recommended, as it is much simpler, but you may also go the manual way if you want to have more control over the full process.
+
+
+## Manual import adding
+
 PE-bear allows for manual adding of new imports into the import table. To do so, you can follow this small tutorial.
 
 #### Step 1 - Make a space by adding a new section
