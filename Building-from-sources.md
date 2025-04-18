@@ -1,12 +1,22 @@
 # How to build on Linux
 
+#### 1. Install Qt development package and QMake
+
 First, you need to install Qt5 or Qt5 development package appropriate for your distribution.
+
+For example, to build with Qt5 on Ubuntu, you need to install `qtbase5-dev` and `qt5-qmake` first. To build with Qt6, you need: `qt6-base-dev` and `qmake6`.
+
+
+#### 2. Clone the code
 
 Then, clone the PE-bear repository with all the dependencies:
 
 ```sh
 git clone --recursive https://github.com/hasherezade/pe-bear
 ```
+
+
+#### 3. Build the code
 
 Enter the repository:
 ```sh
