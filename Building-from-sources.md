@@ -38,4 +38,4 @@ Install the project...
 [ 22%] Built target sig_finder
 [100%] Built target PE-bear
 ```
-The PE-bear binary is in the `bin` directory.
+The PE-bear binary is in the `bin` directory inside the build output path.
