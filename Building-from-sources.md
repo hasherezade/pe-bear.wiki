@@ -2,7 +2,7 @@
 
 #### 1. Install Qt development package and QMake
 
-First, you need to install Qt5 or Qt5 development package appropriate for your distribution.
+First, you need to install Qt5 or Qt6 development package appropriate for your distribution.
 
 For example, to build with Qt5 on Ubuntu, you need to install `qtbase5-dev` and `qt5-qmake` first. To build with Qt6, you need: `qt6-base-dev` and `qmake6`.
 
