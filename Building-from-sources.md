@@ -20,3 +20,21 @@ There are 2 scripts inside: build_qt5.sh (to build with Qt5) and build_qt6.sh (t
 ```
 
 And wait for PE-bear to build.
+If everything went fine, the build will end with:
+
+```sh
+[...]
+[100%] Linking CXX executable PE-bear
+[100%] Built target PE-bear
+Install the project...
+-- Install configuration: ""
+-- Installing: /home/tester/code/pe-bear/build_qt6/bin/PE-bear
+-- Installing: /home/tester/code/pe-bear/build_qt6/share/pixmaps/net.hasherezade.pe-bear.png
+-- Installing: /home/tester/code/pe-bear/build_qt6/share/applications/net.hasherezade.pe-bear.desktop
+-- Installing: /home/tester/code/pe-bear/build_qt6/share/metainfo/net.hasherezade.pe-bear.metainfo.xml
+[  7%] Built target capstone
+[ 19%] Built target bearparser
+[ 21%] Built target libdisasm
+[ 22%] Built target sig_finder
+[100%] Built target PE-bear
+```
