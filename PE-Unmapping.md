@@ -5,7 +5,7 @@ If you open such file with PE-bear, you will get a message informing about the f
 
 Further on, you may do it automatically, with the help of a button that you can find under the "Sections" tab.
 
-![](img/unmap/unmap_file.png)
+![](img/unmap/unmap_file1.png)
 
 See it in action:
 
