@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/4c30a010-6623-40bf-ac91-0e429d7b29a8
 
 ## Manual import adding
 
-PE-bear allows for manual adding of new imports into the import table. To do so, you can follow this small tutorial.
+If you wish to have a full control over the import adding process, you can also choose to do it manually, following this small tutorial.
 
 #### Step 1 - Make a space by adding a new section
 
