@@ -2,7 +2,7 @@ In PE-bear, you can add a new import to the import table automatically or manual
 
 ## Adding import via wizard
 
-[<img src="https://raw.githubusercontent.com/wiki/hasherezade/pe-bear/img/add_import/add_import_via_wizard.png">](https://raw.githubusercontent.com/wiki/hasherezade/pe-bear/img/add_import/add_func_wizard.mp4)
+[](https://raw.githubusercontent.com/wiki/hasherezade/pe-bear/img/add_import/add_func_wizard.mp4)
 
 
 ## Manual import adding
