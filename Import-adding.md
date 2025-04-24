@@ -16,7 +16,7 @@ If you wish to have a full control over the import adding process, you can also 
 
 #### Step 1 - Make a space by adding a new section
 
-_In order to accomodate a new record, the Import Table needs to have sufficient free space at the end. Usually this is not the case. That's why the first step will be to move the table into a new location. Firstly, we will create a section where we want to move our table._
+_In order to accommodate a new record, the Import Table needs to have sufficient free space at the end. Usually this is not the case. That's why the first step will be to move the table into a new location. Firstly, we will create a section where we want to move our table._
 
 Right click on the PE tree view, and select from a menu option of adding a new section.
 
