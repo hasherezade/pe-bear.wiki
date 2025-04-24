@@ -1,4 +1,6 @@
-You can resize the PE to fit section, effectively removing overlay.
+## Removing overlay 
+
+You can resize the PE to fit section, effectively removing overlay. It is done automatically by one button, that you can find on the panel under the "Sections" tab.
 
 ![](img/resize/remove_overlay.png)
 
