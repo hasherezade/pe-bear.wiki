@@ -4,5 +4,4 @@ You can resize the PE to fit section, effectively removing overlay.
 
 See it in action:
 
-https://github.com/user-attachments/assets/fc25e5b0-5b16-4cfb-bbdc-325698787a9e
-
+https://github.com/user-attachments/assets/bea5f585-0842-4323-a7ef-302236173642
