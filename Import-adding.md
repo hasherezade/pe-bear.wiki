@@ -1,6 +1,6 @@
 In PE-bear, you can add a new import to the import table automatically or manually. The automated way is recommended, as it is much simpler, but you may also go the manual way if you want to have more control over the full process.
 
-## Adding import via wizard
+## Adding imports via wizard
 
 PE-bear comes with a convenient wizard with the help of which you can add multiple imports just in few clicks. You can find it on the panel under the "Imports" tab.
 
