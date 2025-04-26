@@ -15,8 +15,23 @@ Then, clone the PE-bear repository with all the dependencies:
 git clone --recursive https://github.com/hasherezade/pe-bear
 ```
 
+#### 3. Checkout the latest release
 
-#### 3. Build the code
+The main branch of the repository includes the latest changes. But this version may be unstable. It is recommended to check out the latest stable release, that passed quality testing.
+
+Find the tag corresponding to the latest release, and check it out in the repository. Example:
+
+```
+git checkout tags/v0.7.1
+```
+
+Make sure that the versions of all submodules correspond to the version of PE-bear. Update them by:
+
+```
+git submodule update --recursive --checkout
+```
+
+#### 4. Build the code
 
 Enter the repository:
 ```sh
