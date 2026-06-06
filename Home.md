@@ -6,5 +6,6 @@ Tips and tricks:
 + [PE Unmapping](https://github.com/hasherezade/pe-bear/wiki/PE-Unmapping)
 + [Removing overlay](https://github.com/hasherezade/pe-bear/wiki/Removing-overlay)
 + [Searching patterns within a PE](https://github.com/hasherezade/pe-bear/wiki/Searching-patterns)
++ [Following addresses within a PE](https://github.com/hasherezade/pe-bear/wiki/Following-address)
 
 More info here: https://hshrzd.wordpress.com/pe-bear/
