@@ -1,4 +1,4 @@
-You can search strings and masked binary patterns within a PE of your choice. 
+You can search patterns within a PE of your choice. 
 
 Click on the PE tree (left hand side) and trigger the context menu. Select "Find pattern". Two different modes of search are available:
 +  Strings (ANSI or Unicode)
