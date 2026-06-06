@@ -1,9 +1,13 @@
-The type of the address in the header is distiguishable by the relevant color code:
+Some of the values within the headers represent addresses within the PE.
+
+The addresses can be of three different types. Each type is represented by a different color:
 + Raw - green
 + RVA - blue
 + VA  - purple
 
-All the addresses within the PE are followable. You can configure if you want to follow them on click, or only from a context menu, by enabling/disabling the relevant checkbox: "Follow on click" in the context menu.
+All valid addresses are followable. Right click on the address opens a context menu.
+
+Depending on the configuration, you can follow the address immediately on the mouse click, or from the context menu. If you want to enable following on mouse click, select the checkbox: "Follow on click" in the context menu.
 
 Also the numbers in the hex editor can be interpreted as addresses and followed if applicable.
 
