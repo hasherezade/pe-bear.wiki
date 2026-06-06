@@ -5,5 +5,6 @@ Tips and tricks:
 + [Import adding](https://github.com/hasherezade/pe-bear/wiki/Import-adding)
 + [PE Unmapping](https://github.com/hasherezade/pe-bear/wiki/PE-Unmapping)
 + [Removing overlay](https://github.com/hasherezade/pe-bear/wiki/Removing-overlay)
++ [Searching patterns within a PE](https://github.com/hasherezade/pe-bear/wiki/Searching-patterns)
 
 More info here: https://hshrzd.wordpress.com/pe-bear/
