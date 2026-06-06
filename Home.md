@@ -7,5 +7,6 @@ Tips and tricks:
 + [Removing overlay](https://github.com/hasherezade/pe-bear/wiki/Removing-overlay)
 + [Searching patterns within a PE](https://github.com/hasherezade/pe-bear/wiki/Searching-patterns)
 + [Following addresses within a PE](https://github.com/hasherezade/pe-bear/wiki/Following-address)
++ [Filling content](https://github.com/hasherezade/pe-bear/wiki/Filling-content)
 
 More info here: https://hshrzd.wordpress.com/pe-bear/
