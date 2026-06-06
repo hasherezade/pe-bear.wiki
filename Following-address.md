@@ -1,4 +1,4 @@
-Some of the values within the headers represent addresses within the PE.
+Some of the values in the headers represent addresses within the PE.
 
 The addresses can be of three different types. Each type is represented by a different color:
 + Raw - green
