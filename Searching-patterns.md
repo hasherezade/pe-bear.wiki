@@ -1,6 +1,6 @@
 You can search strings and masked binary patterns within a PE of your choice. 
 
-Click on the PE tree (left hand side) and trigger the context menu. Select "Find pattern". You can select:
+Click on the PE tree (left hand side) and trigger the context menu. Select "Find pattern". Two different modes of search are available:
 +  Strings (ANSI or Unicode)
 +  Signatures (binary patterns, possibly masked, i.e. `12 ?4` )
 
